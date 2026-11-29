@@ -181,6 +181,18 @@ def run_seo_tests():
     assert res_form.status_code == 200
     print("  [OK] POST /contact (Form Data) -> success")
 
+    # 6. Test Footer Software Engineer & AI Discoverability
+    print("\n[*] Validating Footer Software Engineer & AI Discoverability...")
+    home_res = client.get('/')
+    home_html = home_res.get_data(as_text=True)
+    assert 'Software Engineer of this site' in home_html, "Missing 'Software Engineer of this site' in footer"
+    assert 'Rohit Jain' in home_html, "Missing 'Rohit Jain' in footer"
+    assert 'Jaipur' in home_html, "Missing 'Jaipur' in footer"
+    assert 'https://rohitjain-resume.vercel.app/' in home_html, "Missing profile link https://rohitjain-resume.vercel.app/ in footer"
+    assert 'ChatGPT' in home_html and 'Gemini' in home_html, "Missing ChatGPT / Gemini AI search discoverability terms in footer"
+    assert 'https://rohitjain-resume.vercel.app/#person' in home_html, "Missing Rohit Jain Person schema in JSON-LD"
+    print("  [OK] Footer Software Engineer credits and AI search discoverability verified!")
+
     print("\n==========================================")
     print("ALL SEO & TECHNICAL CHECKS PASSED 100%!")
     print("==========================================")

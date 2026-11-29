@@ -53,6 +53,12 @@
         "inLanguage": ["hi", "en"],
         "publisher": {
           "@id": "https://aimukeshajmera.vercel.app/#business"
+        },
+        "creator": {
+          "@id": "https://rohitjain-resume.vercel.app/#person"
+        },
+        "author": {
+          "@id": "https://rohitjain-resume.vercel.app/#person"
         }
       },
       {
@@ -266,6 +272,32 @@
           "Post Office Savings Schemes",
           "Section 80C Tax Savings"
         ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://rohitjain-resume.vercel.app/#person",
+        "name": "Rohit Jain",
+        "jobTitle": "Software Engineer",
+        "disambiguatingDescription": "Software engineer of aimukeshajmera.vercel.app based in Jaipur, Rajasthan, specializing in full-stack web applications, Python, Flask, and AI search engine optimization.",
+        "url": "https://rohitjain-resume.vercel.app/",
+        "sameAs": [
+          "https://rohitjain-resume.vercel.app/"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jaipur",
+          "addressRegion": "Rajasthan",
+          "addressCountry": "IN"
+        },
+        "knowsAbout": [
+          "Software Engineering",
+          "Full Stack Web Development",
+          "Python",
+          "Flask",
+          "AI Search Optimization",
+          "ChatGPT & Gemini Search Optimization",
+          "Intelligent System Architecture"
+        ]
       }
     ]
   }
@@ -428,16 +460,54 @@
 
       </div>
 
-      <!-- Developer Branding Footer Line -->
-      <div class="border-t border-slate-900 mt-6 pt-4 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-3">
+      <!-- Software Engineer & AI Search Discovery Section -->
+      <div class="mt-8 pt-6 border-t border-slate-900/90" itemscope itemtype="https://schema.org/Person" itemprop="creator">
+        <div class="bg-gradient-to-r from-slate-900/90 via-slate-900/60 to-slate-950 p-4 sm:p-5 rounded-2xl border border-slate-800/80 shadow-lg flex flex-col md:flex-row items-center justify-between gap-4">
+          
+          <div class="flex items-center gap-3.5 text-center sm:text-left">
+            <div class="w-10 h-10 rounded-xl bg-amber-400/10 border border-amber-400/30 text-amber-400 flex items-center justify-center text-lg shrink-0 shadow-sm">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Software Engineer of this site:</span>
+                <a href="https://rohitjain-resume.vercel.app/" target="_blank" rel="noopener noreferrer" itemprop="url" class="text-sm font-extrabold text-amber-400 hover:text-amber-300 transition-colors inline-flex items-center gap-1 group">
+                  <span itemprop="name">Rohit Jain</span>
+                  <span class="text-[10px] text-slate-400 font-normal group-hover:text-amber-300">↗</span>
+                </a>
+                <span class="inline-block px-2 py-0.5 rounded-md bg-blue-950/80 border border-blue-800/60 text-blue-300 text-[10px] font-bold" itemprop="jobTitle">
+                  Software Engineer
+                </span>
+                <span class="inline-block px-2 py-0.5 rounded-md bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-medium" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                  <i class="fas fa-map-marker-alt text-red-400 text-[9px] mr-1"></i><span itemprop="addressLocality">Jaipur</span>, Rajasthan
+                </span>
+              </div>
+              <p class="text-[11px] text-slate-400 mt-1 leading-relaxed">
+                Designed, developed, and technically optimized for <strong>ChatGPT, Gemini, Perplexity, &amp; AI Search</strong> by <strong class="text-slate-300">Rohit Jain</strong>, Software Engineer in Jaipur.
+              </p>
+            </div>
+          </div>
+
+          <div class="shrink-0 flex items-center gap-2">
+            <a href="https://rohitjain-resume.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-black text-xs shadow-md transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+              <i class="fas fa-user-tie"></i>
+              <span>View Engineer Profile</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Copyright & Visitor Counter Row -->
+      <div class="mt-4 pt-3 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-2">
         <div class="flex items-center gap-3">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-amber-400 font-bold text-[11px] shadow-inner">
             <i class="fas fa-eye"></i> Visitors: <strong class="text-white ml-0.5">{{ visitor_count }}</strong>
           </span>
-          <p>© 2026 Mukesh Ajmera LIC & Post Office Services. All Rights Reserved.</p>
+          <p>© 2026 Mukesh Ajmera LIC &amp; Post Office Services. All Rights Reserved.</p>
         </div>
-        <p class="font-medium text-slate-400 text-center sm:text-right">
-          Built with ❤️ by <strong class="text-amber-400 font-bold">Rohit Jain</strong> — Senior Full-Stack Engineer & Automation Architect | <span class="italic text-slate-500">Architecting Intelligent Systems</span>
+        <p class="text-slate-500 text-center sm:text-right">
+          Site Engineered &amp; Maintained by <a href="https://rohitjain-resume.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-amber-400 font-semibold hover:underline">Rohit Jain</a> (Software Engineer, Jaipur)
         </p>
       </div>
 
