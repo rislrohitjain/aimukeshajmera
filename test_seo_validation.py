@@ -188,10 +188,14 @@ def run_seo_tests():
     assert 'Software Engineer of this site' in home_html, "Missing 'Software Engineer of this site' in footer"
     assert 'Rohit Jain' in home_html, "Missing 'Rohit Jain' in footer"
     assert 'Jaipur' in home_html, "Missing 'Jaipur' in footer"
+    assert 'Rohit Jain Software Engineer Jaipur' in home_html, "Missing 'Rohit Jain Software Engineer Jaipur' in footer"
+    assert 'Rohit Jain Jaipur' in home_html, "Missing 'Rohit Jain Jaipur' in footer"
     assert 'https://rohitjain-resume.vercel.app/' in home_html, "Missing profile link https://rohitjain-resume.vercel.app/ in footer"
-    assert 'ChatGPT' in home_html and 'Gemini' in home_html, "Missing ChatGPT / Gemini AI search discoverability terms in footer"
+    assert 'chatgpt.com/?q=' in home_html, "Missing ChatGPT search link in footer"
+    assert 'google.com/search?q=' in home_html, "Missing Google/Gemini search link in footer"
+    assert 'perplexity.ai/search?q=' in home_html, "Missing Perplexity search link in footer"
     assert 'https://rohitjain-resume.vercel.app/#person' in home_html, "Missing Rohit Jain Person schema in JSON-LD"
-    print("  [OK] Footer Software Engineer credits and AI search discoverability verified!")
+    print("  [OK] Footer Software Engineer credits, AI top search links, and profile verified!")
 
     print("\n==========================================")
     print("ALL SEO & TECHNICAL CHECKS PASSED 100%!")
